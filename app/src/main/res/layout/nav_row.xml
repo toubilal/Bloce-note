@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:foreground="?android:attr/selectableItemBackground"
+	android:layout_height="wrap_content"
+	android:orientation="horizontal">
+	<LinearLayout
+		android:orientation="horizontal"
+		android:padding="15dp"
+		android:gravity="center_vertical"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content">
+	<ImageView
+		android:scaleType="fitXY"
+		android:id="@+id/nav_rowImageView"
+		android:layout_width="25dp"
+		android:layout_height="25dp"/>
+
+	<TextView
+		android:layout_marginLeft="30dp"
+		
+		android:textSize="14sp"
+		android:textColor="@color/colorText"
+		android:id="@+id/nav_rowTextView"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Text"/>
+	</LinearLayout>
+	<ImageButton
+		android:layout_width="35dp"
+		android:padding="6dp"
+		android:scaleType="fitCenter"
+		android:layout_height="35dp"
+		android:layout_centerVertical="true"
+		android:layout_alignParentEnd="true"
+		android:layout_alignParentRight="true"
+		android:background="?attr/selectableItemBackgroundBorderless"
+		android:src="@drawable/ic_delete"
+		android:id="@+id/nav_rowImageButton"/>
+	
+
+</RelativeLayout>
+

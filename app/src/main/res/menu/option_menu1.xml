@@ -1,0 +1,35 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+	
+	>
+
+    <item
+        android:id="@+id/item1"
+        android:title="New folder"/>
+	<item
+        android:id="@+id/item2"
+        android:title="aaaaa"/>
+	<item
+        android:id="@+id/item3"
+        android:title="aaaaahhhh"/>
+	<item
+        android:id="@+id/item4"
+        android:title="Sort">
+		<menu>
+			<group android:id="@+id/my_move"
+				android:checkableBehavior="single">
+				<item android:id="@+id/sorttype"
+					android:title="Sort by type" 
+					android:checked="true" 
+					/>
+				<item android:id="@+id/sortname"
+					android:title="Sort by name"
+					/>
+                <item android:id="@+id/sortmodifie"
+					android:title="Sort by modifie" />
+                <item android:id="@+id/sortsize"
+					android:title="Sort by size" />
+            </group>
+		</menu>
+	</item>
+
+</menu>

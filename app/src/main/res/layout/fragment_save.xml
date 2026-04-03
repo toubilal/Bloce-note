@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+	android:gravity="center_vertical"
+    android:layout_height="?attr/actionBarSize"
+    android:orientation="horizontal">
+    <EditText
+		android:layout_width="0dp"
+		android:text="note.txt"
+		android:layout_weight="3"
+		android:singleLine="true"
+		android:layout_marginLeft="15dp"
+		android:background="@drawable/edittext"
+		android:textSize="18sp"
+		android:ems="10"
+		android:selectAllOnFocus="true"
+		android:layout_height="?attr/actionBarSize"
+		android:id="@+id/fragment_saveEditText"/>
+
+	<Button
+		android:id="@+id/fragment_saveButton"
+		style="?android:attr/buttonBarButtonStyle"
+		android:text="OK"
+		android:layout_height="?attr/actionBarSize"
+		android:layout_weight="1"
+		android:layout_marginRight="15dp"
+		android:layout_width="0dp"/>
+</LinearLayout>

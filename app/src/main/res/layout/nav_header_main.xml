@@ -1,0 +1,37 @@
+<RelativeLayout
+         xmlns:android="http://schemas.android.com/apk/res/android"
+	     android:layout_width="match_parent"
+		 android:layout_height="wrap_content"
+		 android:background="@color/colorPrimaryDark">	
+<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		>
+	<TextView
+		android:layout_width="wrap_content"
+		android:layout_height="100dp"
+		android:text="Navigation Header"/>
+	<android.support.v7.widget.RecyclerView
+		android:id="@+id/nav_header_RecyclerView"
+		android:nestedScrollingEnabled="true"
+		android:background="@color/colorBackground"
+		android:layout_marginTop="?attr/actionBarSize"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"	
+		android:scrollbars="vertical"
+		android:focusable="true"
+		android:clickable="true"
+		android:padding="4dp"
+		 />
+</LinearLayout>
+	<View
+		android:layout_width="match_parent"
+		android:id="@+id/list_rowView2"
+		android:layout_alignParentEnd="true"
+		android:layout_alignParentBottom="true"
+		android:layout_height="1dp"
+		android:background="#FFD5D5D5"/>
+	
+		
+</RelativeLayout>

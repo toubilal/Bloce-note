@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+	
+    tools:showIn="navigation_view">
+   
+	<item android:title="Add Folder">
+        <menu>
+            <item
+                android:id="@+id/nav_Add"
+                android:icon="@drawable/nav_add"
+                android:title="Add_Folder" />
+        </menu>
+    </item>
+
+    <item android:title="Communicate">
+        <menu>
+            <item
+                android:id="@+id/nav_share"
+                android:icon="@drawable/nav_share"
+                android:title="Share" />
+            <item
+                android:id="@+id/nav_apropos"
+                android:icon="@drawable/nav_apropos"
+                android:title="Apropos" />
+        </menu>
+    </item>
+
+</menu>

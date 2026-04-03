@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:animateLayoutChanges="true"
+	android:layout_height="match_parent">
+
+	<android.support.design.widget.AppBarLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:id="@+id/homeandroid.support.design.widget.AppBarLayout"
+		android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+		app:layout_behavior="tou.bi.tools.blocnote.FixAppBarLayoutBehavior">
+		<TextView
+			app:layout_scrollFlags="scroll|enterAlwaysCollapsed"
+			android:layout_width="match_parent"
+			android:text="ADM"
+			android:gravity="center"
+			android:singleLine="true"
+			android:textSize="18sp"
+			android:layout_height="wrap_content"
+			android:id="@+id/homeTextView"/>
+		<android.support.v7.widget.Toolbar
+			android:id="@+id/mainToolbar"
+			android:layout_width="match_parent"
+			android:layout_height="?attr/actionBarSize"
+			android:background="?attr/colorPrimary"
+			
+			/>
+
+	</android.support.design.widget.AppBarLayout>
+	
+	<FrameLayout 
+					android:layout_width="match_parent" 
+					android:layout_height="match_parent" 
+	            	app:layout_behavior="@string/appbar_scrolling_view_behavior">
+					
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		>
+		<FrameLayout
+			android:layout_height="wrap_content"
+			android:layout_width="match_parent"
+			android:id="@+id/homeFrameLayout1"
+		>
+
+		</FrameLayout>
+		<android.support.v7.widget.RecyclerView
+			android:id="@+id/recyclerView1"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:focusable="true"
+			android:layout_weight="1"
+			android:clickable="true"
+			android:padding="4dp"
+			android:scrollbars="vertical"/>
+	
+		
+		<LinearLayout
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:id="@+id/homeLinearLayout"
+			android:gravity="center"
+			android:visibility="gone"
+			android:paddingTop="2dp"
+			android:orientation="horizontal">
+
+			<EditText
+				android:layout_width="0dp"
+				android:text="note.txt"
+				android:layout_weight="3"
+				android:singleLine="true"
+				android:layout_marginLeft="15dp"
+				android:background="@drawable/edittext"
+				android:textSize="18sp"
+				android:ems="10"
+				android:selectAllOnFocus="true"
+				android:layout_height="?attr/actionBarSize"
+				android:id="@+id/t3"/>
+
+			<Button
+				android:id="@+id/mb2"
+			    style="?android:attr/buttonBarButtonStyle"
+				android:text="OK"
+				android:layout_height="?attr/actionBarSize"
+				android:layout_weight="1"
+				android:layout_marginRight="15dp"
+				android:layout_width="0dp"/>
+
+		</LinearLayout>
+
+	</LinearLayout>
+	</FrameLayout>
+	<FrameLayout
+        android:layout_gravity="bottom"
+		android:layout_height="wrap_content"
+		android:layout_width="match_parent"
+		android:id="@+id/homeFrameLayout"
+	/>
+		
+	
+</android.support.design.widget.CoordinatorLayout>
+

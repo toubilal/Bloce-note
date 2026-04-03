@@ -1,0 +1,39 @@
+<menu
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto">
+	<item
+        android:id="@+id/item8"
+		android:enabled="false"
+		android:icon="@drawable/ic_notify"
+		app:showAsAction="ifRoom"
+		android:title="Notification"
+	/>
+	<item
+        android:id="@+id/item7"
+		android:icon="@drawable/ic_search"
+		app:showAsAction="ifRoom"
+		android:title="Search"
+		  />
+	
+	
+	<item
+		app:showAsAction="never"
+        android:id="@+id/item1"
+        android:title="Save"/>
+	<item
+		app:showAsAction="never"
+        android:id="@+id/item2"
+        android:title="Save as"/>
+	<item
+		app:showAsAction="never"
+        android:id="@+id/item3"
+        android:title="To the end"/>
+	<item
+		app:showAsAction="never"
+        android:id="@+id/item5"
+        android:title="Share"/>
+	
+	
+	
+
+	</menu>

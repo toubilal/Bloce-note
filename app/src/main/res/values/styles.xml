@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="colorControlNormal">@color/colorControlNormal</item>
+    	<item name="colorControlHighlight">@color/colorControlHighlight</item>
+		<item name="android:windowDisablePreview">true</item>
+	</style>
+	<style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+	
+	<style name="Theme.AppCompat.Light.NoActionBar.FullScreen" parent="@style/Theme.AppCompat.Light.NoActionBar">
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowActionBar">false</item>
+		<item name="android:windowFullscreen">true</item>
+		<item name="android:windowContentOverlay">@null</item>
+	</style>
+	
+	<style name="AppTheme.Dark" parent="Theme.AppCompat.DayNight.NoActionBar">
+		
+		<item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorAccent</item>
+		<item name="android:windowBackground">#FF1E252B</item>
+		<item name="android:panelFullBackground">@drawable/menu_full_bg</item>
+		<item name="colorControlHighlight">@color/colorControlHighlight</item>
+		<item name="android:textColor">#FFFFFF</item>
+		<item name="android:textColorPrimary">@color/text_primary_dark</item>
+		<item name="android:textColorSecondary">@color/text_secondary_dark</item>
+		
+			</style>
+	
+	
+	
+	
+	<drawable name="menu_full_bg">@color/background_dark</drawable>
+	
+	
+	<style name="AppTheme.Dark.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+	
+	
+	<style name="AppTimePicker" parent="@android:style/Widget.Material.TimePicker">
+		<item name="android:timePickerMode">clock</item>
+		<item name="android:headerBackground">@color/colorPrimaryDark</item>
+		<item name="android:numbersTextColor">@color/colorText</item>
+		<item name="android:numbersBackgroundColor">@color/colorPrimary</item>
+		<item name="android:numbersSelectorColor">@color/colorAccent</item>
+		<item name="android:popupBackground">@color/colorBackground</item>
+		<item name="android:textColor">@color/colorText</item>
+		<item name="android:amPmTextColor">@color/colorText</item>
+		<item name="android:itemBackground">@color/colorBackground</item>
+		</style>
+	
+	
+	<style name="AppTheme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+		
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowFullscreen">true</item>
+		<item name="android:windowContentOverlay">@null</item>
+	</style>
+	
+</resources>

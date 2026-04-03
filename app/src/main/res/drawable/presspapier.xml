@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item>
+		<shape android:shape="rectangle">
+			<solid android:color="@color/colorAppbar"/>
+			<corners android:topLeftRadius="0.0px" android:topRightRadius="0.0px" android:bottomRightRadius="00.0px" android:bottomLeftRadius="0.0px"/>
+			<stroke 
+				android:top="2.0px"
+				android:bottom="0.0px"
+				 android:color="#000000"/>
+		</shape>
+	</item>
+</layer-list>

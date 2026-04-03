@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:clickable="true"
+	android:padding="5dp"
+	android:foreground="?android:attr/selectableItemBackground"
+	android:layout_height="wrap_content"
+	android:layout_marginBottom="4dp"
+>
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_vertical"
+		android:orientation="horizontal">
+
+		<ImageView
+			android:scaleType="fitXY"
+			android:layout_centerVertical="true"
+			android:id="@+id/list_row1ImageView1"
+			android:layout_width="37dp"	
+			android:tint="@color/colorText"
+			android:layout_height="48dp"
+			android:src="@drawable/image_7"/>
+
+		<LinearLayout
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginLeft="15dp"
+			android:orientation="vertical">
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:id="@+id/list_row1TextView1"
+				android:layout_height="wrap_content"
+				android:text="Text"
+				android:gravity="left"
+				android:textStyle="bold"
+				android:textColor="@color/colorText"
+				android:ems="20"
+				android:textSize="18sp"/>
+
+			<TextView
+				android:layout_width="wrap_content"
+				android:textSize="14sp"
+				android:ems="12"
+				android:ellipsize="end" 
+				android:maxLines="1"
+				android:gravity="left"
+				android:singleLine="true"
+				android:maxLength="30"
+				android:layout_marginBottom="10dp"
+				android:id="@+id/list_row1TextView2"
+				android:layout_height="wrap_content"
+				android:text=""/>
+
+		</LinearLayout>
+
+	</LinearLayout>
+
+	<ImageButton
+		android:layout_width="35dp"
+		android:layout_marginRight="4dp"
+		android:padding="6dp"
+		android:scaleType="fitCenter"
+		android:layout_height="35dp"
+		android:layout_centerVertical="true"
+		android:layout_alignParentEnd="true"
+		android:layout_alignParentRight="true"
+		android:background="?attr/selectableItemBackgroundBorderless"
+		android:src="@drawable/ic_option"
+		android:id="@+id/list_row1ImageButton1"/>
+	<ImageView
+		android:layout_width="35dp"
+		android:layout_marginRight="82dp"
+		android:padding="6dp"
+		android:scaleType="fitCenter"
+		android:layout_height="35dp"
+		android:layout_centerVertical="true"
+		android:layout_alignParentEnd="true"
+		android:layout_alignParentRight="true"
+		android:src="@drawable/ic_pin"
+		android:id="@+id/list_rowImageButton1"/>
+	<ImageView
+		android:layout_width="35dp"
+		android:layout_marginRight="43dp"
+		android:padding="6dp"
+		android:scaleType="fitCenter"
+		android:layout_height="35dp"
+		android:clickable="true"
+		android:layout_centerVertical="true"
+		android:layout_alignParentEnd="true"
+		android:layout_alignParentRight="true"
+		android:src="@drawable/ic_notify"
+		android:id="@+id/row_notify1"/>
+
+</RelativeLayout>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+

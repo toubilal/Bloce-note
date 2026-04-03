@@ -1,0 +1,146 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+	android:weightSum="5"
+	android:gravity="center_vertical"
+	android:background="@color/colorBackground"
+    android:layout_height="?attr/actionBarSize"
+    android:orientation="horizontal">
+    <LinearLayout 
+		android:layout_weight="1"
+		android:id="@+id/fragment_selectLinearLayoutCoper" 
+		android:orientation="vertical"
+		android:gravity="center_horizontal"
+		android:clickable="true"
+		android:focusable="true"
+		android:layout_width="0dp" 
+		android:background="@drawable/imagebutton"
+		android:layout_height="wrap_content"
+	>
+		<ImageView
+			android:src="@drawable/ic_coper"
+			android:scaleType="fitCenter"
+			android:padding="10dp"
+			android:tint="@color/colorText"
+			android:layout_width="35dp"
+			android:layout_height="35dp"
+		/>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Coper"
+		/>
+
+
+	</LinearLayout>
+	<LinearLayout 
+		android:layout_weight="1"
+		android:id="@+id/fragment_selectLinearLayoutCut" 
+		android:orientation="vertical"
+		android:gravity="center_horizontal"
+		android:clickable="true"
+		android:focusable="true"
+		android:layout_width="0dp" 
+		android:background="@drawable/imagebutton"
+		android:layout_height="wrap_content"
+	>
+		<ImageView
+			android:src="@drawable/ic_cut"
+			android:scaleType="fitCenter"
+			android:tint="@color/colorText"
+			android:padding="10dp"
+			android:layout_width="35dp"
+			android:layout_height="35dp"
+		/>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Cut"
+		/>
+
+
+	</LinearLayout>
+
+	<LinearLayout 
+		android:layout_weight="1"
+		android:id="@+id/fragment_selectLinearLayoutDelete" 
+		android:orientation="vertical"
+		android:gravity="center_horizontal"
+		android:clickable="true"
+		android:focusable="true"
+		android:layout_width="0dp" 
+		android:background="@drawable/imagebutton"
+		android:layout_height="wrap_content"
+	>
+		<ImageView
+			android:src="@drawable/ic_delete"
+			android:scaleType="fitCenter"
+			android:padding="10dp"
+			android:tint="@color/colorText"
+			android:layout_width="35dp"
+			android:layout_height="35dp"
+		/>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Delete"
+		/>
+
+
+	</LinearLayout>
+	<LinearLayout 
+		android:layout_weight="1"
+		android:id="@+id/fragment_selectLinearLayoutShare" 
+		android:orientation="vertical"
+		android:gravity="center_horizontal"
+		android:clickable="true"
+		android:focusable="true"
+		android:layout_width="0dp" 
+		android:background="@drawable/imagebutton"
+		android:layout_height="wrap_content"
+	>
+		<ImageView
+			android:src="@drawable/nav_share"
+			android:scaleType="fitCenter"
+			android:padding="10dp"
+			android:tint="@color/colorText"
+			android:layout_width="35dp"
+			android:layout_height="35dp"
+		/>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Share"
+		/>
+
+
+	</LinearLayout>
+	<LinearLayout 
+		android:layout_weight="1"
+		android:id="@+id/fragment_selectLinearLayoutOption" 
+		android:orientation="vertical"
+		android:gravity="center_horizontal"
+		android:clickable="true"
+		android:focusable="true"
+		android:layout_width="0dp" 
+		android:background="@drawable/imagebutton"
+		android:layout_height="wrap_content"
+		>
+		<ImageView
+			android:src="@drawable/ic_option"
+			android:scaleType="fitCenter"
+			android:padding="10dp"
+			android:tint="@color/colorText"
+			android:layout_width="35dp"
+			android:layout_height="35dp"
+			/>
+		<TextView
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="More"
+		/>
+		
+		
+</LinearLayout>
+	
+	
+</LinearLayout>

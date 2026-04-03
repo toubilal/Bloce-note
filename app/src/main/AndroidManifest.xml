@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="tou.bi.tools.blocnote" >
+	<uses-permission android:name="android.permission.WAKE_LOCK"></uses-permission>
+	
+	<uses-permission android:name="android.permission.VIBRATE" />
+	<uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name = "android.permission.WRITE_EXTERNAL_STORAGE"/>
+	<uses-permission android:name = "android.permission.READ_EXTERNAL_STORAGE"/>
+	<uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+	
+		
+	
+	
+	
+	<application
+		android:configChanges="uiMode"
+		android:name=".AIDEApplication"
+		android:name=".var"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_luncher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme"
+		android:supportsRtl = "true"
+		android:resizeableActivity = "true">	
+        <activity
+            android:name=".Splashfirstactivity"
+			android:label="@string/app_name"
+			android:theme="@style/Theme.AppCompat.Light.NoActionBar.FullScreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+        	android:name=".DebugActivity"/>
+	<activity android:name=".home" android:screenOrientation="portrait" android:label="" />
+		<activity android:name=".layouttext"  android:label="" />
+		<activity android:name=".MainActivity"   android:label="@string/app_name"  android:theme="@style/AppTheme">	
+			</activity>	
+		<receiver android:name=".MyReceiver" 
+			android:permission="android.permission.RECEIVE_BOOT_COMPLETED">
+			<intent-filter>
+				<action android:name="android.intent.action.BOOT_COMPLETED" />
+				<action android:name="android.intent.action.QUICKBOOT_POWERON" />
+				<action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+				<category android:name="android.intent.category.DEFAULT" />
+			</intent-filter>
+		</receiver>	
+		<service  android:name="tou.bi.tools.blocnote.bootreceiver" 
+			android:exported="false"
+			android:permission="android.permission.BIND_JOB_SERVICE"
+		/>
+		<provider
+			android:name="android.support.v4.content.FileProvider"
+			android:authorities="tou.bi.tools.blocnote.files"
+			android:exported="false"
+			android:grantUriPermissions="true" >
+			<meta-data
+				android:name="android.support.FILE_PROVIDER_PATHS"
+				android:resource="@xml/my_paths" />
+		</provider>
+			</application>
+
+</manifest>

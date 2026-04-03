@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2196f3</color>
+    <color name="colorPrimaryDark">#1976d2</color>
+    <color name="colorAccent">#f44336</color>
+    <color name="colorControlNormal">#64b5f6</color>
+    <color name="colorControlHighlight">#bbdefb</color>
+	<color name="colorBackground">#ffffff</color>
+	<color name="colorText">#000000</color>
+	<color name="colorBackgroundrow3">#FF3050DC</color>
+	<color name="colorBackgrounMenu">#ffffff</color>
+	<color name="colorTextHint">#cccccc</color>
+	<color name="colorAppbar">#ffffff</color>
+	</resources>
